@@ -216,11 +216,9 @@ The application will open in your browser.
 
 ## 📸 Application Screenshots
 
-Add screenshots of your Streamlit application here.
-
 ### Home Page
 
-![Home Page](screenshots/dashboard.png)
+![Home Page](Screenshot 2027-01-01 212656.png)
 
 > Replace this image with an actual screenshot of your application.
 
