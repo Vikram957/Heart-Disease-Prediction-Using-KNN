@@ -216,11 +216,13 @@ The application will open in your browser.
 
 ## 📸 Application Screenshots
 
-### Home Page
+### 🏠 Home Page
 
-![Home Page](Screenshot 2027-01-01 212656.png)
+![Heart Disease Prediction Home Page](screenshots/Screenshot%202027-01-01%20212656.png)
 
-> Replace this image with an actual screenshot of your application.
+### 📊 Prediction Result
+
+![Heart Disease Prediction Result](screenshots/Screenshot%202027-01-01%20212812.png)
 
 ## 📈 Model Evaluation
 
