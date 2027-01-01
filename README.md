@@ -218,11 +218,11 @@ The application will open in your browser.
 
 ### 🏠 Home Page
 
-![Heart Disease Prediction Home Page](screenshots/Screenshot%202027-01-01%20212656.png)
+![Heart Disease Prediction Home Page](screenshot/Home.png)
 
 ### 📊 Prediction Result
 
-![Heart Disease Prediction Result](screenshots/Screenshot%202027-01-01%20212812.png)
+![Heart Disease Prediction Result](screenshot/Result.png)
 
 ## 📈 Model Evaluation
 
