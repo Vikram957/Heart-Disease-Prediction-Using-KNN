@@ -267,8 +267,8 @@ Aspiring AI/ML Engineer | Python | Machine Learning | Data Science
 
 Final-year B.Tech Computer Science student passionate about Machine Learning, Artificial Intelligence, and developing practical applications using Python.
 
-- GitHub: [Your GitHub Profile](https://github.com/Vikram957)
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/vikram-singh-b85845298/)
+- GitHub: [GitHub Profile](https://github.com/Vikram957)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/vikram-singh-b85845298/)
 
 ---
 
